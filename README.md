@@ -1,3 +1,3 @@
 # apna-collage--demo
-This is my first git repository
+This is my first git repository.
 author name Moksh rai
